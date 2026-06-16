@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Train seats</h1>
+    <label>Seat number</label>
+    <input type="number" id="seat" placeholder="seat number">
+    <button onclick="seat3ac()">Submit</button>
+    <h2 id="result"></h2>
+    <label>Seat number</label>
+    <input type="number" id="seat2" placeholder="seat number">
+    <button onclick="seat2ac()">submit</button>
+    <h2 id="result2"></h2>
+
+    <script>
+        function seat3ac(){
+            let num=document.getElementById("seat").value; 
+            let r=num%8
+            if(r==1||r==4){
+                document.getElementById("result").textContent="lower";
+            }
+            else if(r==2||r==5){
+                document.getElementById("result").textContent="middle";
+            }
+            else if(r==3||r==6){
+                document.getElementById("result").textContent="upper";
+            }
+            else if(r==7){
+                document.getElementById("result").textContent="side lower";
+            }
+            else if (r==0){
+                document.getElementById("result").textContent="side upper";
+            }
+            else{
+                document.getElementById("result").textContent="invalid";
+            }
+        }
+        function seat2ac(){
+            let num2=document.getElementById("seat2").value; 
+            let r=num2%6
+            if(r==1||r==3){
+                document.getElementById("result2").textContent="lower";
+            }
+            else if(r==2||r==4){
+                document.getElementById("result2").textContent="upper";
+            }
+            else if(r==5){
+                document.getElementById("result2").textContent="side lower";
+            }
+            else if (r==0){
+                document.getElementById("result2").textContent="side upper";
+            }
+            else{
+                document.getElementById("result2").textContent="invalid";
+            }
+        }
+    </script>
+</body>
+</html>
